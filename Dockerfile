@@ -6,7 +6,7 @@ WORKDIR /workspace
 COPY specification /specification
 
 # 2. Build teststate-client-java library
-COPY implementation/client/teststate-client-java /workspace/teststate-client-java
+COPY implementation/client/client-java /workspace/teststate-client-java
 WORKDIR /workspace/teststate-client-java
 RUN mvn install -DskipTests
 
