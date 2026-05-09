@@ -1,10 +1,10 @@
-package me.hsgamer.testgenesis.agent.junit;
+package me.hsgamer.teststate.agent.junit;
 
 import com.google.protobuf.Struct;
 import com.google.protobuf.Value;
-import me.hsgamer.testgenesis.client.context.TestSessionContext;
-import me.hsgamer.testgenesis.client.utils.UapUtils;
-import me.hsgamer.testgenesis.uap.v1.*;
+import me.hsgamer.teststate.client.context.TestSessionContext;
+import me.hsgamer.teststate.client.utils.UapUtils;
+import me.hsgamer.teststate.uap.v1.*;
 import org.junit.platform.engine.TestExecutionResult;
 import org.junit.platform.launcher.TestExecutionListener;
 import org.junit.platform.launcher.TestIdentifier;

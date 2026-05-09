@@ -1,9 +1,9 @@
-package me.hsgamer.testgenesis.agent.junit;
+package me.hsgamer.teststate.agent.junit;
 
-import me.hsgamer.testgenesis.client.context.TestSessionContext;
-import me.hsgamer.testgenesis.client.processor.TestSessionProcessor;
-import me.hsgamer.testgenesis.client.utils.UapUtils;
-import me.hsgamer.testgenesis.uap.v1.*;
+import me.hsgamer.teststate.client.context.TestSessionContext;
+import me.hsgamer.teststate.client.processor.TestSessionProcessor;
+import me.hsgamer.teststate.client.utils.UapUtils;
+import me.hsgamer.teststate.uap.v1.*;
 import org.junit.platform.launcher.core.LauncherDiscoveryRequestBuilder;
 import org.junit.platform.launcher.core.LauncherFactory;
 import org.junit.platform.launcher.listeners.SummaryGeneratingListener;
@@ -252,7 +252,7 @@ public class JUnitProcessor implements TestSessionProcessor {
         }
 
         Class<?>[] keyClasses = {
-                me.hsgamer.testgenesis.client.Agent.class,
+                me.hsgamer.teststate.client.Agent.class,
                 org.junit.Test.class,
                 org.hamcrest.Matcher.class,
                 org.junit.jupiter.api.Test.class,

@@ -1,6 +1,6 @@
-package me.hsgamer.testgenesis.agent.junit;
+package me.hsgamer.teststate.agent.junit;
 
-import me.hsgamer.testgenesis.client.Agent;
+import me.hsgamer.teststate.client.Agent;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 

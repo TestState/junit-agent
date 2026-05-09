@@ -1,4 +1,4 @@
-package me.hsgamer.testgenesis.agent.junit;
+package me.hsgamer.teststate.agent.junit;
 
 import org.jboss.shrinkwrap.resolver.api.maven.Maven;
 import org.slf4j.Logger;
