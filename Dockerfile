@@ -21,7 +21,7 @@ FROM eclipse-temurin:21-jdk
 WORKDIR /app
 
 # Copy the main jar and the dependency libraries
-COPY --from=build /workspace/junit-agent/target/junit-agent-1.0.0-SNAPSHOT.jar /app/agent.jar
+COPY --from=build /workspace/junit-agent/target/teststate-junit-agent-1.0.0-SNAPSHOT.jar /app/agent.jar
 COPY --from=build /workspace/junit-agent/target/lib /app/lib
 
 # Default environment variables
