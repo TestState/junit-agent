@@ -6,8 +6,8 @@ WORKDIR /workspace
 COPY specification /specification
 
 # 2. Build teststate-client-java library
-COPY implementation/client/client-java /workspace/teststate-client-java
-WORKDIR /workspace/teststate-client-java
+COPY implementation/client/client-java /workspace/client-java
+WORKDIR /workspace/client-java
 RUN mvn install -DskipTests
 
 # 3. Build junit-agent
